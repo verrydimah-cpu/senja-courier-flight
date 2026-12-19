@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Senja Courier — Island Post at Dusk</title>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; background: #14102b; overflow: hidden; }
+  #stage { position: fixed; inset: 0; display: grid; place-items: center;
+           background: radial-gradient(120% 90% at 50% 0%, #2b1d4e 0%, #14102b 70%); }
+  #game-canvas { display: block; width: min(100vw, 177.78vh); height: min(56.25vw, 100vh);
+                 box-shadow: 0 24px 80px rgba(0,0,0,.65); background: #1b1440; }
+  #fallback-note { position: fixed; left: 12px; bottom: 10px; color: #cfc6ff;
+                   font: 13px/1.4 system-ui, sans-serif; opacity: .75; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game-canvas" width="1280" height="720" aria-label="Senja Courier flight game"></canvas>
+</div>
+<div id="fallback-note">Click game · WASD fly · Shift throttle</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
